@@ -4,12 +4,13 @@ Below are the list of commands used:
 #terraform workspace list
 #terraform workspace new dev
 #terraform workspace select dev
-# Subcommands:
-#     delete    Delete a workspace
-#     list      List Workspaces
-#     new       Create a new workspace
-#     select    Select a workspace
-#     show      Show the name of the current workspace
+Subcommands:
+    delete    Delete a workspace
+    list      List Workspaces
+    new       Create a new workspace
+    select    Select a workspace
+    show      Show the name of the current workspace
+
 
 state file: the state file create multiple state file based on the workspaces/environments 
 <img width="1611" height="577" alt="image" src="https://github.com/user-attachments/assets/cf6cecfe-0099-4abb-b75b-1d6752923161" />
