@@ -1,14 +1,23 @@
 The main purpose of the terraform workspaces are we isolated the environments separately.
 for example : we have dev,sit,prod we have the space code but using the terraform workspace new dev or sit or prod we can create the workspace.
 Below are the list of commands used:
+
 #terraform workspace list
+
 #terraform workspace new dev
+
 #terraform workspace select dev
+
 Subcommands:
+
     delete    Delete a workspace
+    
     list      List Workspaces
+    
     new       Create a new workspace
+    
     select    Select a workspace
+    
     show      Show the name of the current workspace
 
 
