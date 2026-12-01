@@ -7,13 +7,13 @@ resource "aws_instance" "web_server" {
   vpc_security_group_ids = [aws_security_group.terraform_workspace.id]
 
   tags = {
-    Name = "Terraform-workspaces"
+    Name = "Terraform-workspaces-${terraform.workspace}"
   }
 }
 
 # 1. Security Group allowing SSH access
 resource "aws_security_group" "terraform_workspace" {
-  name        = "Terraform-workspaces"
+  name        = "Terraform-workspaces-${terraform.workspace}"
   description = "Allow SSH inbound traffic"
 
   ingress {
@@ -30,6 +30,6 @@ resource "aws_security_group" "terraform_workspace" {
     cidr_blocks = ["0.0.0.0/0"]
   }
     tags = {
-    Name = "Terraform-workspaces"
+    Name = "Terraform-workspaces-${terraform.workspace}"
   }
 }
